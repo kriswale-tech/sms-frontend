@@ -29,4 +29,11 @@ export default defineConfig([
       eqeqeq: 'error',
     },
   },
+  {
+    files: ['**/routes.tsx'],
+    rules: {
+      // Route modules often export route trees ({authRoutes}) or loaders, not only components.
+      'react-refresh/only-export-components': 'off',
+    },
+  },
 ])
