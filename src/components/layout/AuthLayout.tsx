@@ -4,7 +4,7 @@ import { Outlet } from 'react-router-dom'
 const AuthLayout = () => {
   return (
     <div
-      className="flex flex-col items-center  h-screen p-10 pt-32 bg-cover bg-center"
+      className="flex flex-col items-center  min-h-screen p-10 py-32 bg-cover bg-center"
       style={{ backgroundImage: `url(${backgroundImage})` }}
     >
       <Outlet />
